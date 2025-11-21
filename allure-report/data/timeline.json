@@ -1,0 +1,30 @@
+{
+  "uid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+  "name" : "timeline",
+  "children" : [ {
+    "name" : "Laptop-10226",
+    "children" : [ {
+      "name" : "23132@Laptop-10226.main(1)",
+      "children" : [ {
+        "name" : "Accordain",
+        "uid" : "510628a4a05641f8",
+        "parentUid" : "32f8fefdaa0079e1ec5ee8a66a132ede",
+        "status" : "passed",
+        "time" : {
+          "start" : 1763694838530,
+          "stop" : 1763694870135,
+          "duration" : 31605
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "32f8fefdaa0079e1ec5ee8a66a132ede"
+    } ],
+    "uid" : "4f658b3f9f4bd816171a6508638fe65c"
+  } ]
+}

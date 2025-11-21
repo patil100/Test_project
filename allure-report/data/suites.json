@@ -1,0 +1,34 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "All Test Suite",
+    "children" : [ {
+      "name" : "D:/Automation_project/Test_Project",
+      "children" : [ {
+        "name" : "widgets",
+        "children" : [ {
+          "name" : "Accordain",
+          "uid" : "510628a4a05641f8",
+          "parentUid" : "6867dee6a2d93e097285e2189c19b761",
+          "status" : "passed",
+          "time" : {
+            "start" : 1763694838530,
+            "stop" : 1763694870135,
+            "duration" : 31605
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "newPassed" : false,
+          "newBroken" : false,
+          "retriesCount" : 0,
+          "retriesStatusChange" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "6867dee6a2d93e097285e2189c19b761"
+      } ],
+      "uid" : "ce54d6114f3cf3a1791df2860b380aa3"
+    } ],
+    "uid" : "7d0421919ebcae780c955830177c9415"
+  } ]
+}

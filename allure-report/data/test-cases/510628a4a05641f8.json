@@ -1,0 +1,98 @@
+{
+  "uid" : "510628a4a05641f8",
+  "name" : "Accordain",
+  "fullName" : "widgets.Accordain",
+  "historyId" : "3d00a65cd7bd169209b5d2b3b15165c5",
+  "time" : {
+    "start" : 1763694838530,
+    "stop" : 1763694870135,
+    "duration" : 31605
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ {
+    "name" : "DriverInvocation",
+    "time" : {
+      "start" : 1763694835907,
+      "stop" : 1763694838477,
+      "duration" : 2570
+    },
+    "description" : "",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "afterStages" : [ {
+    "name" : "teardown",
+    "time" : {
+      "start" : 1763694870243,
+      "stop" : 1763694870627,
+      "duration" : 384
+    },
+    "description" : "",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "widgets"
+  }, {
+    "name" : "testClass",
+    "value" : "widgets"
+  }, {
+    "name" : "testMethod",
+    "value" : "Accordain"
+  }, {
+    "name" : "parentSuite",
+    "value" : "All Test Suite"
+  }, {
+    "name" : "suite",
+    "value" : "D:/Automation_project/Test_Project"
+  }, {
+    "name" : "subSuite",
+    "value" : "widgets"
+  }, {
+    "name" : "host",
+    "value" : "Laptop-10226"
+  }, {
+    "name" : "thread",
+    "value" : "23132@Laptop-10226.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "testng"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "510628a4a05641f8.json",
+  "parameterValues" : [ ]
+}
